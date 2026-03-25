@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Sanjana Satish | Portfolio</title>
+  <!-- Google Fonts & Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f4f7fc;
+      color: #1e2a3e;
+      line-height: 1.5;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 32px;
+      box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      transition: all 0.2s ease;
+    }
+
+    /* header / hero */
+    .hero {
+      background: linear-gradient(135deg, #0f2b3d 0%, #1b4a6e 100%);
+      padding: 2.2rem 2.5rem;
+      color: white;
+    }
+
+    .name-title h1 {
+      font-size: 2.7rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.3rem;
+    }
+
+    .badge-location {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 0.5rem;
+      font-weight: 400;
+      font-size: 1rem;
+      opacity: 0.9;
+    }
+
+    .badge-location span {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.15);
+      padding: 0.3rem 1rem;
+      border-radius: 40px;
+      backdrop-filter: blur(2px);
+    }
+
+    .contact-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.8rem;
+      margin-top: 1.6rem;
+      row-gap: 0.8rem;
+    }
+
+    .contact-bar a, .contact-bar span {
+      color: white;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.9rem;
+      transition: 0.2s;
+      background: rgba(255,255,255,0.08);
+      padding: 0.3rem 1rem;
+      border-radius: 40px;
+    }
+
+    .contact-bar a:hover {
+      background: #2c6e9e;
+      transform: translateY(-2px);
+    }
+
+    /* main layout */
+    .main-grid {
+      display: grid;
+      grid-template-columns: 1fr 2.1fr;
+      gap: 0;
+    }
+
+    /* sidebar (left) */
+    .sidebar {
+      background: #fefefe;
+      padding: 2rem 1.8rem;
+      border-right: 1px solid #e2edf2;
+    }
+
+    .section {
+      margin-bottom: 2rem;
+    }
+
+    .section h3 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: -0.2px;
+      color: #0f2b3d;
+      border-left: 4px solid #1b6b8f;
+      padding-left: 0.8rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 0.5rem;
+    }
+
+    .skill-tags span {
+      background: #eaf2f7;
+      padding: 0.3rem 1rem;
+      border-radius: 30px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: #1a4b6e;
+    }
+
+    .lang-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.4rem 0;
+      border-bottom: 1px dashed #dce7ef;
+      font-weight: 500;
+    }
+
+    .soft-list, .interest-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    .soft-list li, .interest-list li {
+      background: #f0f5f9;
+      padding: 0.25rem 1rem;
+      border-radius: 40px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      list-style: none;
+    }
+
+    .cert-item {
+      margin-bottom: 0.9rem;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+
+    .cert-item i {
+      width: 1.6rem;
+      color: #1b6b8f;
+    }
+
+    /* right content */
+    .content {
+      padding: 2rem 2rem 2rem 1.8rem;
+      background: white;
+    }
+
+    .edu-card {
+      margin-bottom: 1.5rem;
+    }
+
+    .edu-title {
+      font-weight: 800;
+      font-size: 1rem;
+      color: #0f2b3d;
+    }
+
+    .edu-meta {
+      font-size: 0.8rem;
+      color: #4b6f86;
+      margin: 0.2rem 0 0.4rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+
+    .project-card {
+      background: #fafeff;
+      border-radius: 20px;
+      padding: 1.2rem;
+      margin-bottom: 1.4rem;
+      border: 1px solid #e2edf2;
+      transition: 0.2s;
+    }
+
+    .project-card:hover {
+      border-color: #bdd9e8;
+      box-shadow: 0 6px 12px -10px rgba(0,0,0,0.08);
+    }
+
+    .project-title {
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: #135b7a;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .project-stack {
+      font-family: monospace;
+      font-size: 0.7rem;
+      background: #eef3f7;
+      padding: 0.2rem 0.6rem;
+      border-radius: 20px;
+      font-weight: 500;
+    }
+
+    .project-desc {
+      margin-top: 0.6rem;
+      font-size: 0.88rem;
+      color: #2c4458;
+      padding-left: 0.2rem;
+    }
+
+    .objective-text {
+      background: #eef6fb;
+      padding: 1rem 1.2rem;
+      border-radius: 24px;
+      margin: 1rem 0 1.2rem 0;
+      font-size: 0.9rem;
+      line-height: 1.5;
+      border-left: 3px solid #1b6b8f;
+    }
+
+    hr {
+      margin: 1rem 0;
+      border: 0;
+      height: 1px;
+      background: linear-gradient(90deg, #cbdde6, transparent);
+    }
+
+    @media (max-width: 780px) {
+      .main-grid {
+        grid-template-columns: 1fr;
+      }
+      .sidebar {
+        border-right: none;
+        border-bottom: 1px solid #e2edf2;
+      }
+      .hero {
+        padding: 1.5rem;
+      }
+      .name-title h1 {
+        font-size: 2rem;
+      }
+      .content {
+        padding: 1.5rem;
+      }
+      .contact-bar {
+        gap: 0.8rem;
+      }
+    }
+
+    .icon-fix {
+      width: 1.2rem;
+      text-align: center;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.7rem;
+      padding: 1rem;
+      background: #f8fafc;
+      border-top: 1px solid #e2edf2;
+      color: #5a7a92;
+    }
+    a {
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <!-- Hero section with name & contact -->
+  <div class="hero">
+    <div class="name-title">
+      <h1>Sanjana Satish</h1>
+      <div class="badge-location">
+        <span><i class="fas fa-map-marker-alt"></i> Bangalore, Karnataka</span>
+        <span><i class="fas fa-graduation-cap"></i> MCA (Pursuing)</span>
+      </div>
+    </div>
+    <div class="contact-bar">
+      <a href="tel:+917204125423"><i class="fas fa-phone-alt"></i> +91-7204125423</a>
+      <a href="mailto:sanjananaik556@gmail.com"><i class="fas fa-envelope"></i> sanjananaik556@gmail.com</a>
+      <a href="#" target="_blank"><i class="fab fa-linkedin"></i> linkedin.com/in/sanjana-satish-270078294</a>
+      <a href="#" target="_blank"><i class="fab fa-github"></i> https://github.com/SanjanaSatish-sh</a>
+    </div>
+  </div>
+
+  <div class="main-grid">
+    <!-- LEFT SIDEBAR: Skills, Languages, Soft Skills, Interests, Certs -->
+    <aside class="sidebar">
+      <!-- Technical Skills -->
+      <div class="section">
+        <h3><i class="fas fa-code icon-fix"></i> Technical Skills</h3>
+        <div class="skill-tags">
+          <span>C</span><span>C++</span><span>Java</span><span>SQL</span><span>Python</span>
+          <span>HTML</span><span>CSS</span><span>ReactJs</span><span>Spring Boot</span>
+          <span>Node.js</span><span>MongoDB</span><span>Express</span>
+        </div>
+        <div style="margin-top: 12px;">
+          <div class="skill-tags">
+            <span>VS Code</span><span>Jupyter Notebook</span><span>GitHub</span>
+            <span>ChatGPT</span><span>DeepSeek</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Languages -->
+      <div class="section">
+        <h3><i class="fas fa-language"></i> Languages</h3>
+        <div class="lang-item"><span>English</span> <span>Fluent</span></div>
+        <div class="lang-item"><span>Kannada</span> <span>Native</span></div>
+        <div class="lang-item"><span>Hindi</span> <span>Conversational</span></div>
+      </div>
+
+      <!-- Soft Skills -->
+      <div class="section">
+        <h3><i class="fas fa-users"></i> Soft Skills</h3>
+        <ul class="soft-list">
+          <li>Time Management</li><li>Active Listening</li><li>Decision-Making</li><li>Teamwork</li>
+        </ul>
+      </div>
+
+      <!-- Personal Interests -->
+      <div class="section">
+        <h3><i class="fas fa-heart"></i> Interests</h3>
+        <ul class="interest-list">
+          <li>Machine Learning</li><li>Problem Solving</li><li>Blogging</li><li>Web Development</li>
+        </ul>
+      </div>
+
+      <!-- Certifications -->
+      <div class="section">
+        <h3><i class="fas fa-certificate"></i> Certifications</h3>
+        <div class="cert-item"><i class="fas fa-check-circle"></i> Python Course – Akash Group Institutions</div>
+        <div class="cert-item"><i class="fas fa-check-circle"></i> Full Stack Development – Infosys Springboard</div>
+      </div>
+    </aside>
+
+    <!-- RIGHT CONTENT: Education, Objectives, Projects -->
+    <main class="content">
+      <!-- Education -->
+      <div class="section">
+        <h3><i class="fas fa-university"></i> Education</h3>
+        <div class="edu-card">
+          <div class="edu-title">Master of Computer Applications (MCA) – Pursuing</div>
+          <div class="edu-meta">Akash Global College of Management and Science, Bangalore | 2024 – 2026</div>
+          <div>Bangalore City University</div>
+        </div>
+        <div class="edu-card">
+          <div class="edu-title">Bachelor of Applied Science (CS)</div>
+          <div class="edu-meta">Government First Grade College, Honnavar | 2020 – 2023</div>
+          <div>CGPA: 75.5% | Karnataka University Dharwad</div>
+        </div>
+      </div>
+
+      <!-- Objectives / About -->
+      <div class="section">
+        <h3><i class="fas fa-bullseye"></i> Objective</h3>
+        <div class="objective-text">
+          I'm a motivated and curious learner with a passion for software engineering and web development. 
+          I enjoy solving real-world problems through Java and Python. Currently, I'm studying Master of Computer 
+          Applications at Akash Global College of Management and Science in Bangalore. I'm constantly seeking 
+          opportunities to grow, collaborate, and make meaningful contributions.
+          <br><br>
+          Currently, I'm seeking opportunities where I can apply my skills, grow professionally, and learn from 
+          experienced mentors. I'm excited to begin my professional journey and connect with others in the industry.
+        </div>
+      </div>
+
+      <!-- PROJECTS Section (highlighted) -->
+      <div class="section">
+        <h3><i class="fas fa-laptop-code"></i> Featured Project</h3>
+        <div class="project-card">
+          <div class="project-title">
+            Tour Booking System 
+            <span class="project-stack"><i class="fab fa-react"></i> MERN Stack</span>
+          </div>
+          <div class="project-desc">
+            <strong>Tech stack:</strong> HTML, CSS, React.js, MongoDB, Node.js, Express.js.
+            <ul style="margin-top: 8px; margin-left: 1.2rem; list-style-type: circle;">
+              <li>Developed a full-stack tour booking module with 4–5 dynamic pages and collaborative functionality.</li>
+              <li>Integrated 5–6 new features including Login, Registration, Book Now, Reviews, and Comment system.</li>
+              <li>Managed database schemas, RESTful APIs, and seamless integration with existing modules.</li>
+            </ul>
+          </div>
+        </div>
+        <!-- Additional personal projects hint to show depth -->
+        <div style="margin-top: 0.2rem;">
+          <div class="project-card" style="background: #fff;">
+            <div class="project-title">
+              Personal Portfolio & Blog-Platform 
+              <span class="project-stack">React / Node</span>
+            </div>
+            <div class="project-desc">
+              Designed a responsive portfolio site with blog capabilities, integrated markdown support, and 
+              dynamic theming. Showcasing problem-solving and modern UI practices.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- extra: developer tools / github mindset -->
+      <div class="section">
+        <h3><i class="fas fa-tools"></i> Tools & Workflow</h3>
+        <div class="skill-tags" style="margin-top: 0;">
+          <span>Git & GitHub</span><span>VS Code</span><span>Jupyter Notebook</span>
+          <span>Postman</span><span>Agile Mindset</span><span>ChatGPT/DeepSeek</span>
+        </div>
+        <hr>
+        <div style="font-size: 0.85rem; color: #2a5778; margin-top: 0.8rem;">
+          <i class="fas fa-graduation-cap"></i> Passionate about building clean, scalable web apps and exploring AI/ML.
+        </div>
+      </div>
+    </main>
+  </div>
+  <footer>
+    <span>📍 Based in Bangalore • Open for internships & opportunities • Let's connect!</span>
+  </footer>
+</div>
+</body>
+</html>
